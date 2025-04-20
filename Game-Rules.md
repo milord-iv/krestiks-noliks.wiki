@@ -1,6 +1,3 @@
-<html><body>
-<!--StartFragment--><div class="md-code-block md-code-block-dark"><pre>## **3. Правила игры (`Game-Rules.md`)**
-```markdown
 # 📜 Правила игры  
 
 ### 🔹 Основные правила  
@@ -9,10 +6,12 @@
 3. Если поле заполнено, но никто не выиграл – ничья.  
 
 ### 🔹 Пример игрового поля  </pre></div><div class="markdown-table-wrapper">
-0 | 0 | 0
+
+1 | 2 | 3
 -- | -- | --
-0 | 0 | 0
-0 | 0 | 0
+4 | 5 | 6
+7 | 8 | 9
+
 
 </div><div class="md-code-block md-code-block-dark"><div class="md-code-block-banner-wrap"><div class="md-code-block-banner md-code-block-banner-lite"><div class="_121d384"><div class="d2a24f03"><span class="d813de27"></span></div><div class="d2a24f03"><div class="efa13877"></div></div></div></div></div></div><pre>
 ### 🔹 Управление  
