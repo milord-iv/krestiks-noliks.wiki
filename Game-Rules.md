@@ -14,7 +14,7 @@
 
 
 </div><div class="md-code-block md-code-block-dark"><div class="md-code-block-banner-wrap"><div class="md-code-block-banner md-code-block-banner-lite"><div class="_121d384"><div class="d2a24f03"><span class="d813de27"></span></div><div class="d2a24f03"><div class="efa13877"></div></div></div></div></div></div><pre>
-### 🔹 Управление  
+ 🔹 Управление  
 - клик мышкой по клетке.  </pre><!--EndFragment-->
 </body>
 </html>
